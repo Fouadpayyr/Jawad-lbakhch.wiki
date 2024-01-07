@@ -1,1 +1,1 @@
-https://github.com/HExXXD/CRACK/blob/main/A.txt
+https://github.com/Fouadpayyr/Jawad-lbakhch.wiki.git
